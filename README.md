@@ -32,6 +32,7 @@ Styling: Tailwind CSS
 AI & Machine Learning: MediaPipe Face Mesh for real-time facial landmark detection.
 
 3D Graphics: Spline Viewer for the interactive hero background.
+Botpress WebChat for your floating AI chatbot support
 
 ⚙️ How to Run Locally
 Because this application uses advanced browser features like webcam access and loads external AI models, you cannot run it by simply double-clicking the index.html file due to browser security policies (CORS).
